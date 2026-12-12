@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@testing-library/jest-dom": "^5.11.4",
+    "@testing-library/jest-dom": "^5.17.0",
     "caver-js": "file:../..",
     "constants-browserify": "^1.0.0",
     "crypto-browserify": "^3.12.0",
@@ -39,7 +39,7 @@
     ]
   },
   "devDependencies": {
-    "cypress": "^7.0.0",
+    "cypress": "^16.5.1",
     "pm2": "^5.2.2"
   }
 }
